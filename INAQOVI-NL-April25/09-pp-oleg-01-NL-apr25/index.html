@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patients with AML who have an unfavourable mutation</title>
+  <link rel="stylesheet" href="css/styles.css" type="text/css">
+	<script src="js/inaqoui-en-functions.js"></script>
+  <script src="js/veeva-library.js"></script>
+</head>
+
+<body>
+  
+  <!-- Start Main Menu -->
+  <div id="mainMenu" class="mainMenuWrapper">
+    <div class="mainMenuTop"></div>
+    <div onclick="menuSlide()" class="mainMenuMiddle pointer"></div>
+    <div class="mainMenuBottom">
+      <menu class="mainMenuItems">
+        <li onclick="gotoBurden()">Burden</li>
+        <li onclick="gotoPatient()">Patient categories</li>
+        <li onclick="gotoPpIntro()">Patient selection</li>
+        <li onclick="gotoIntroInaqoui()">Introducing INAQOVI</li>
+        <li onclick="gotoAscertain()">ASCERTAIN study design</li>
+        <li onclick="gotoBio()">Bioequivalence</li>
+        <li onclick="gotoSafety()">Safety profile</li>
+        <li onclick="gotoPosology()">Posology</li>
+        <li onclick="gotoReasons()">Reasons to choose INAQOVI</li>
+      </menu>
+    </div>
+  </div>
+  <!-- End Main Menu -->
+  
+  <div class="mainWrapper">
+    
+    <header>
+      <h1>Patients with AML who have an unfavourable mutation</h1>
+    </header>
+    
+    <main>
+      <img src="images/pp-intro-oleg-main.jpg" alt="">
+    </main>
+    
+    <footer>
+      <p>AML = acute myeloid leukaemia, TP53 = tumour protein 53</p>
+      <div class="footerButtonsWrapper">
+        <div class="footerButtons">
+          <button class="footerHomeButton" onclick="gotoHome()"><img class="buttonIcon" src="images/home-button-icon.svg" alt=""></button>
+          <button onclick="location.href='assets/sm-pc-inaqovi-jun24.pdf'">PI</button>
+        </div>
+        <div class="footerButtons">
+          <button class="footerHomeButton" onclick="JSprevSlide()"><img class="buttonIcon" src="images/footer-arrow-left.svg" alt=""></button>
+          <button class="footerHomeButton" onclick="gotoPpOleg()"><img class="buttonIcon" src="images/footer-arrow-right.svg" alt=""></button>
+        </div>
+      </div>
+    </footer>
+        
+  </div>
+  
+</body>
+</html>

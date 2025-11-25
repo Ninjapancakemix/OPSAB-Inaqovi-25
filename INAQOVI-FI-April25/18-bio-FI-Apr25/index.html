@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>INAQOVI has demonstrated equivalent systemic exposure to IV decitabine</title>
+  <link rel="stylesheet" href="css/styles.css" type="text/css">
+	<script src="js/inaqoui-en-functions.js"></script>
+  <script src="js/veeva-library.js"></script>
+</head>
+
+<body>
+  
+  <!-- Start PopUp 01 -->
+  <div id="popUp01" class="popUpWrapper hidden">
+    <div class="popUpInner01">
+      <a href="JavaScript:void(0)" onclick="closePopUp01()"><img class="poupUpClose" src="images/close-button.svg" alt=""></a>
+      <div class="popUpContent">
+        <h2 class="popUpHeading">References</h2>
+        <ol class="popUpText">
+          <li>INAQOVI. Summary of Product Characteristics.</li>
+          <li>Geissler K et al. Oral decitabine–cedazuridine versus intravenous decitabine for acute myeloid leukaemia (ASCERTAIN): A randomised, crossover, registration, pharmacokinetics study. Br J Haematol. 2024 Nov;205(5):1734-1745.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+  <!-- End PopUp 01 -->
+  
+  <!-- Start Main Menu -->
+  <div id="mainMenu" class="mainMenuWrapper">
+    <div class="mainMenuTop"></div>
+    <div onclick="menuSlide()" class="mainMenuMiddle pointer"></div>
+    <div class="mainMenuBottom">
+      <menu class="mainMenuItems">
+        <li onclick="gotoBurden()">Burden</li>
+        <li onclick="gotoPatient()">Patient categories</li>
+        <li onclick="gotoPpIntro()">Patient selection</li>
+        <li onclick="gotoIntroInaqoui()">Introducing INAQOVI</li>
+        <li onclick="gotoAscertain()">ASCERTAIN study design</li>
+        <li onclick="gotoBio()">Bioequivalence</li>
+        <li onclick="gotoSafety()">Safety profile</li>
+        <li onclick="gotoPosology()">Posology</li>
+        <li onclick="gotoReasons()">Reasons to choose INAQOVI</li>
+      </menu>
+    </div>
+  </div>
+  <!-- End Main Menu -->
+  
+  <div class="mainWrapper">
+    
+    <header>
+      <h1>INAQOVI has demonstrated equivalent<br>systemic exposure to IV decitabine<sup>1,2</sup></h1>
+    </header>
+    
+    <main>
+      <img src="images/bio-main-en.svg" alt="">
+    </main>
+    
+    <footer>
+      <p class="italic noBorder" style="padding-bottom: 0;">Geissler K et al. Br J Haematol. 2024 Nov;205(5):1734-1745.</p>
+      <p>AML = acute myeloid leukaemia, AUC<sub>0-24hr</sub> = area under the curve over a 24 hour dosing interval intravenous, CI = confidence interval, IV= intravenous</p>
+      <div class="footerButtonsWrapper">
+        <div class="footerButtons">
+          <button class="footerHomeButton" onclick="gotoHome()"><img class="buttonIcon" src="images/home-button-icon.svg" alt=""></button>
+          <button onclick="location.href='assets/sm-pc-inaqovi-jun24.pdf'">PI</button>
+          <button onclick="showPopUp01()">References</button>
+        </div>
+        <div class="footerButtons">
+          <button class="footerHomeButton" onclick="JSprevSlide()"><img class="buttonIcon" src="images/footer-arrow-left.svg" alt=""></button>
+          <button class="footerHomeButton" onclick="JSnextSlide()"><img class="buttonIcon" src="images/footer-arrow-right.svg" alt=""></button>
+        </div>
+      </div>
+    </footer>
+        
+  </div>
+  
+</body>
+</html>

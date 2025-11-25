@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What could an oral treatment mean to a patient like Hassan?</title>
+  <link rel="stylesheet" href="css/styles.css" type="text/css">
+	<script src="js/inaqoui-en-functions.js"></script>
+  <script src="js/veeva-library.js"></script>
+</head>
+
+<body>
+  
+  <!-- Start PopUps -->
+  <div id="popUp01" class="popUpWrapper hidden">
+    <div class="popUpInner">
+      <a href="JavaScript:void(0)" onclick="closePopUp01()"><img class="poupUpClose" src="images/close-button.svg" alt=""></a>
+      <div class="popUpContent">
+        <h2 class="popUpHeading">References</h2>
+        <ol class="popUpText">
+          <li>Acute Leukemia Advocates Network (ALAN) Global Quality of Life Survey 2023; accessed at: <a href="https://acuteleuk.org/wp-content/uploads/2017/09/ALAN-Global-Quality-of-Life-survey_-Final-report-2023.pdf" target="_blank">https://acuteleuk.org/wp-content/uploads/2017/09/ALAN-Global-Quality-of-Life-survey_-Final-report-2023.pdf</a>.</li>
+          <li>Delmas A et al. Exploring preferences of different modes of administration of hypomethylating agent treatments among patients with acute myeloid leukemia. <span class="italic">Front Oncol.</span> 2023: 8;13:1160966.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+  <!-- End PopUps -->
+  
+  <!-- Start Main Menu -->
+  <div id="mainMenu" class="mainMenuWrapper">
+    <div class="mainMenuTop"></div>
+    <div onclick="menuSlide()" class="mainMenuMiddle pointer"></div>
+    <div class="mainMenuBottom">
+      <menu class="mainMenuItems">
+        <li onclick="gotoBurden()">Burden</li>
+        <li onclick="gotoPatient()">Patient categories</li>
+        <li onclick="gotoPpIntro()">Patient selection</li>
+        <li onclick="gotoIntroInaqoui()">Introducing INAQOVI</li>
+        <li onclick="gotoAscertain()">ASCERTAIN study design</li>
+        <li onclick="gotoBio()">Bioequivalence</li>
+        <li onclick="gotoSafety()">Safety profile</li>
+        <li onclick="gotoPosology()">Posology</li>
+        <li onclick="gotoReasons()">Reasons to choose INAQOVI</li>
+      </menu>
+    </div>
+  </div>
+  <!-- End Main Menu -->
+  
+  <main>
+    <div class="mainInner">
+      <div class="mainHeading">
+        <h1>What could an oral treatment mean to a patient like Hassan?</h1>
+        <img src="images/heading-underline.svg" alt="">
+      </div>
+      <div class="mainItem">
+        <img src="images/pp-icon-points.svg" alt="">
+        <button class="option-button">Saves time otherwise spent travelling to and from clinics<sup>1</sup></button>
+      </div>
+      <div class="mainItem">
+        <img src="images/pp-icon-heart.svg" alt="">
+        <button class="option-button">Requires less support from caregivers when attending hospital for treatment<sup>1</sup></button>
+      </div>
+      <div class="mainItem">
+        <img src="images/pp-icon-calendar.svg" alt="">
+        <button class="option-button">More time away from clinical settings<sup>2</sup></button>
+      </div>
+      <div class="submitButton">
+        <button onclick="Clickstream()" id="submit">Submit</button>
+      </div>
+    </div>
+  </main>
+  
+  <footer>
+    <div class="footerButtonsWrapper">
+      <div class="footerButtons">
+        <button class="footerHomeButton" onclick="gotoHome()"><img class="buttonIcon" src="images/home-button-icon.svg" alt=""></button>
+        <button onclick="location.href='assets/sm-pc-inaqovi-jun24.pdf'">PI</button>
+        <button onclick="showPopUp01()">References</button>
+      </div>
+      <div class="footerButtons">
+        <button class="footerHomeButton" onclick="JSprevSlide()"><img class="buttonIcon" src="images/footer-arrow-left.svg" alt=""></button>
+        <button class="footerHomeButton" onclick="gotoIntroInaqoui()"><img class="buttonIcon" src="images/footer-arrow-right.svg" alt=""></button>
+      </div>
+    </div>
+  </footer>
+        
+  </div>
+  
+</body>
+</html>

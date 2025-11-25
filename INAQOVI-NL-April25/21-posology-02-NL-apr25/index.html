@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dose adjustments</title>
+  <link rel="stylesheet" href="css/styles.css" type="text/css">
+	<script src="js/inaqoui-en-functions.js"></script>
+  <script src="js/veeva-library.js"></script>
+</head>
+
+<body>
+  
+  <!-- Start PopUp 01 -->
+  <div id="popUp01" class="popUpWrapper hidden">
+    <div class="popUpInner01">
+      <a href="JavaScript:void(0)" onclick="closePopUp01()"><img class="poupUpClose" src="images/close-button.svg" alt=""></a>
+      <div class="popUpContent">
+        <h2 class="popUpHeading">References</h2>
+        <ol class="popUpText">
+          <li>INAQOVI. Summary of Product Characteristics.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+  <!-- End PopUp 01 -->
+
+  <!-- Start PopUp 02 -->
+  <div id="popUp02" class="popUpWrapper hidden">
+    <div class="popUpInner01">
+      <a href="JavaScript:void(0)" onclick="closePopUp02()"><img class="poupUpClose" src="images/close-button.svg" alt=""></a>
+      <div class="popUpContent">
+        <h2 class="popUpHeading">Management of non-haematologic adverse reactions<sup>1</sup></h2>
+        <p>Subsequent treatment cycles must be delayed for the following non-haematologic adverse reactions and resumed at the same or reduced dose upon resolution:</p>
+        <ul>
+          <li>Serum creatinine 2 mg/dL or greater</li>
+          <li>Serum bilirubin 2 times the ULN or greater</li>
+          <li>ALT or AST 2 times the ULN or greater</li>
+          <li>Active or uncontrolled infection</li>
+        </ul> 
+        <p>Dose adjustments for all other Grade 3 or higher adverse reactions should follow institutional guidelines.</p>
+        <p class="bold">For more detailed information, please see the INAQOVI Summary of Product Characteristics.</p>
+        <p style="font-size: 1.5vh; margin: 2vh 0 0 0;">ALT = alanine aminotransferase, AST = aspartate aminotransferase, ULN = upper limit of normal</p>
+        <ol class="popUpText" style="margin: 0;">
+          <li>INAQOVI. Summary of Product Characteristics.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+  <!-- End PopUp 02 -->
+  
+  <!-- Start PopUp 03 -->
+  <div id="popUp03" class="popUpWrapper hidden">
+    <div class="popUpInner01">
+      <a href="JavaScript:void(0)" onclick="closePopUp03()"><img class="poupUpClose" src="images/close-button.svg" alt=""></a>
+      <div class="popUpContent">
+        <h2 class="popUpHeading">Special populations<sup>1</sup></h2>
+        <p><span class="bold">Hepatic impairment</span><br>Studies in patients with hepatic impairment have not been conducted. The need for dose adjustment in patients with hepatic impairment has not been evaluated. If worsening hepatic function occurs, patients should be carefully monitored.</p>
+        <p><span class="bold">Renal impairment</span><br>No adjustment of starting dose is recommended for patients with mild or moderate renal impairment (CrCl &ge;30 mL/min/1.73 m<sup>2</sup>). Due to the potential for increased adverse reactions, patients with moderate renal impairment (CrCl 30 to 59 mL/min/1.73 m<sup>2</sup>) must be monitored. INAQOVI has not been studied in patients with severe renal impairment (CrCl 15 to 29 mL/min/1.73 m<sup>2</sup>) or end stage renal disease (CrCl &lt;15 mL/min/1.73m<sup>2</sup>).</p>
+        <p class="bold">For more detailed information, please see the INAQOVI Summary of Product Characteristics.</p>
+        <p style="font-size: 1.5vh; margin: 1vh 0 0 0;">CrCl = creatinine clearance</p>
+        <ol class="popUpText" style="margin: 0;">
+          <li>INAQOVI. Summary of Product Characteristics.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+  <!-- End PopUp 03 -->
+  
+  <!-- Start Main Menu -->
+  <div id="mainMenu" class="mainMenuWrapper">
+    <div class="mainMenuTop"></div>
+    <div onclick="menuSlide()" class="mainMenuMiddle pointer"></div>
+    <div class="mainMenuBottom">
+      <menu class="mainMenuItems">
+        <li onclick="gotoBurden()">Burden</li>
+        <li onclick="gotoPatient()">Patient categories</li>
+        <li onclick="gotoPpIntro()">Patient selection</li>
+        <li onclick="gotoIntroInaqoui()">Introducing INAQOVI</li>
+        <li onclick="gotoAscertain()">ASCERTAIN study design</li>
+        <li onclick="gotoBio()">Bioequivalence</li>
+        <li onclick="gotoSafety()">Safety profile</li>
+        <li onclick="gotoPosology()">Posology</li>
+        <li onclick="gotoReasons()">Reasons to choose INAQOVI</li>
+      </menu>
+    </div>
+  </div>
+  <!-- End Main Menu -->
+  
+  <div class="mainWrapper">
+    
+    <header>
+      <h1>Dose adjustments for haematologic adverse reactions<sup>1</sup></h1>
+    </header>
+    
+    <main>
+      <img src="images/posology-02-main-en.svg" alt="">
+    </main>
+    
+    <footer>
+      <div class="footerColumns">
+        <h3>For more detailed information, please see the<br>INAQOVI Summary of Product Characteristics.</h3>
+        <div class="buttons">
+          <button onclick="showPopUp02()">Non-haematologic adverse reactions</button>
+          <button onclick="showPopUp03()">Special populations</button>
+        </div>
+      </div>
+      <p>ANC = absolute neutrophil count, CBC = complete blood count</p>
+      <div class="footerButtonsWrapper">
+        <div class="footerButtons">
+          <button class="footerHomeButton" onclick="gotoHome()"><img class="buttonIcon" src="images/home-button-icon.svg" alt=""></button>
+          <button onclick="location.href='assets/sm-pc-inaqovi-jun24.pdf'">PI</button>
+          <button onclick="showPopUp01()">References</button>
+        </div>
+        <div class="footerButtons">
+          <button class="footerHomeButton" onclick="JSprevSlide()"><img class="buttonIcon" src="images/footer-arrow-left.svg" alt=""></button>
+          <button class="footerHomeButton" onclick="JSnextSlide()"><img class="buttonIcon" src="images/footer-arrow-right.svg" alt=""></button>
+        </div>
+      </div>
+    </footer>
+        
+  </div>
+  
+</body>
+</html>

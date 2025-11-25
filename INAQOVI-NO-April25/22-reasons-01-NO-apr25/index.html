@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reasons to choose INAQOVI</title>
+  <link rel="stylesheet" href="css/styles.css" type="text/css">
+	<script src="js/inaqoui-en-functions.js"></script>
+  <script src="js/veeva-library.js"></script>
+</head>
+
+<body>
+  
+  <!-- Start PopUp 01 -->
+  <div id="popUp01" class="popUpWrapper hidden">
+    <div class="popUpInner01">
+      <a href="JavaScript:void(0)" onclick="closePopUp01()"><img class="poupUpClose" src="images/close-button.svg" alt=""></a>
+      <div class="popUpContent">
+        <h2 class="popUpHeading">References</h2>
+        <ol class="popUpText">
+          <li>INAQOVI. Summary of Product Characteristics.</li>
+          <li>Geissler K et al. Oral decitabine–cedazuridine versus intravenous decitabine for acute myeloid leukaemia (ASCERTAIN): A randomised, crossover, registration, pharmacokinetics study. Br J Haematol. 2024 Nov;205(5):1734-1745.</li>
+          <li>Oakley C et al. Safe practice and nursing care of patients receiving oral anti-cancer medicines: a position statement from UKONS. <span class="italic">Ecancermedicalscience.</span> 2010;4:177.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+  <!-- End PopUp 01 -->
+  
+  <!-- Start Main Menu -->
+  <div id="mainMenu" class="mainMenuWrapper">
+    <div class="mainMenuTop"></div>
+    <div onclick="menuSlide()" class="mainMenuMiddle pointer"></div>
+    <div class="mainMenuBottom">
+      <menu class="mainMenuItems">
+        <li onclick="gotoBurden()">Burden</li>
+        <li onclick="gotoPatient()">Patient categories</li>
+        <li onclick="gotoPpIntro()">Patient selection</li>
+        <li onclick="gotoIntroInaqoui()">Introducing INAQOVI</li>
+        <li onclick="gotoAscertain()">ASCERTAIN study design</li>
+        <li onclick="gotoBio()">Bioequivalence</li>
+        <li onclick="gotoSafety()">Safety profile</li>
+        <li onclick="gotoPosology()">Posology</li>
+        <li onclick="gotoReasons()">Reasons to choose INAQOVI</li>
+      </menu>
+    </div>
+  </div>
+  <!-- End Main Menu -->
+  
+  <div class="mainWrapperColumn">
+    
+    <div class="mainCol01">
+      <footer>
+        <div class="footerButtonsWrapper">
+          <div class="footerButtons">
+            <button class="footerHomeButton" onclick="gotoHome()"><img class="buttonIcon" src="images/home-button-icon.svg" alt=""></button>
+            <button onclick="location.href='assets/sm-pc-inaqovi-jun24.pdf'">PI</button>
+            <button onclick="showPopUp01()">References</button>
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <div class="mainCol02">
+      <header>
+        <h1>Reasons to choose INAQOVI</h1>
+      </header>
+      
+      <main class="mainCol02ReasonsWrapper">
+        <div class="mainCol02Reason">
+          <div>
+            <img src="images/reasons-icon-house.svg" alt="">
+          </div>
+          <div>
+            <p>INAQOVI is a <span class="bold">fixed-dose oral</span> preparation so can be <span class="bold">taken at home</span></p>
+          </div>
+        </div>
+        <div class="mainCol02Reason">
+          <div>
+            <img src="images/reasons-icon-molecules.svg" alt="">
+          </div>
+          <div>
+            <p>INAQOVI has demonstrated <span class="bold">equivalent systemic exposure</span> to IV Decitabine<sup>1</sup></p>
+          </div>
+        </div>
+        <div class="mainCol02Reason">
+          <div>
+            <img src="images/reasons-icon-tick.svg" alt="">
+          </div>
+          <div>
+            <p>INAQOVI has a <span class="bold">safety profile similar</span> to IV decitabine<sup>2</sup></p>
+          </div>
+        </div>
+        <div class="mainCol02Reason">
+          <div>
+            <img src="images/reasons-icon-hands.svg" alt="">
+          </div>
+          <div>
+            <p>Oral treatment may <span class="bold">reduce the burden on healthcare resources</span><sup>3</sup></p>
+          </div>
+        </div>
+        <div class="mainCol02Logo">
+          <img src="images/reasons-logo.svg" alt="">
+        </div>
+      </main>
+      
+      <footer>
+        <p>IV = intravenous</p>
+        <div class="footerButtonsWrapper">
+          <div class="footerButtons">
+          
+          </div>
+          <div class="footerButtons">
+            <button class="footerHomeButton" onclick="JSprevSlide()"><img class="buttonIcon" src="images/footer-arrow-left.svg" alt=""></button>
+            <button class="footerHomeButton" onclick="JSnextSlide()"><img class="buttonIcon" src="images/footer-arrow-right.svg" alt=""></button>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+  </div>
+  
+</body>
+</html>

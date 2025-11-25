@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASCERTAIN study design</title>
+  <link rel="stylesheet" href="css/styles.css" type="text/css">
+	<script src="js/inaqoui-en-functions.js"></script>
+  <script src="js/veeva-library.js"></script>
+</head>
+
+<body>
+  
+  <!-- Start PopUp 01 -->
+  <div id="popUp01" class="popUpWrapper hidden">
+    <div class="popUpInner01">
+      <a href="JavaScript:void(0)" onclick="closePopUp01()"><img class="poupUpClose" src="images/close-button.svg" alt=""></a>
+      <div class="popUpContent">
+        <h2 class="popUpHeading">References</h2>
+        <ol class="popUpText">
+          <li>Geissler K et al. Oral decitabine–cedazuridine versus intravenous decitabine for acute myeloid leukaemia (ASCERTAIN): A randomised, crossover, registration, pharmacokinetics study. Br J Haematol. 2024 Nov;205(5):1734-1745.</li>
+          <li>INAQOVI. Summary of Product Characteristics.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+  <!-- End PopUp 01 -->
+  
+  <!-- Start PopUp 02 -->
+  <div id="popUp02" class="popUpWrapper hidden">
+    <div class="popUpInner02">
+      <a href="JavaScript:void(0)" onclick="closePopUp02()"><img class="poupUpClose" src="images/close-button.svg" alt=""></a>
+      <div class="popUpContent">
+        <h2 class="popUpHeading">Eligibility<sup>1</sup></h2>
+        <div class="popUpBullets">
+          <div>
+            <ul>
+              <li>Candidates for intravenous decitabine</li>
+              <li>ECOG PS 0–1</li>
+              <li>Life expectancy of &gt;3 months</li>
+            </ul>
+          </div>
+          <div>
+            <ul>
+              <li>Adequate organ function</li>
+              <li>One prior cycle of hypomethylating agent was allowed</li>
+            </ul>
+          </div>
+        </div>
+        <div class="popUpFooter">
+          <p class="popUpPara">ECOG = European Cooperative Oncology Group, PS = performance status</p>
+          <ol class="popUpRefs">
+            <li>Geissler K et al. Br J Haematol. 2024 Nov;205(5):1734-1745.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- End PopUp 02 -->
+  
+  <!-- Start PopUp 03 -->
+  <div id="popUp03" class="popUpWrapper hidden">
+    <div class="popUpInner03">
+      <a href="JavaScript:void(0)" onclick="closePopUp03()"><img class="poupUpClose" src="images/close-button.svg" alt=""></a>
+      <div class="popUpContent">
+        <h2 class="popUpHeading">Primary endpoint<sup>1</sup></h2>
+        <div class="popUpBullets">
+          <div>
+            <ul>
+              <li>Total 5 days decitabine <span class="bold">AUC equivalence</span> (oral/IV 90% CI between 80% and 125%)</li>
+            </ul>
+          </div>
+        </div>
+        <h2 class="popUpHeading">Secondary endpoints</h2>
+        <div class="popUpBullets">
+          <div>
+            <ul>
+              <li><span class="bold">Efficacy:</span> response rate, transfusion independence,<br>duration of response, event-free and overall survival</li>
+              <li><span class="bold">Safety</span></li>
+              <li><span class="bold">Maximum LINE-1 demethylation</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="popUpFooter">
+          <p class="popUpPara">AUC = Area Under Curve, CI = confidence interval</p>
+          <ol class="popUpRefs">
+            <li>Geissler K et al. Br J Haematol. 2024 Nov;205(5):1734-1745.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- End PopUp 03 -->
+  
+  <!-- Start Main Menu -->
+  <div id="mainMenu" class="mainMenuWrapper">
+    <div class="mainMenuTop"></div>
+    <div onclick="menuSlide()" class="mainMenuMiddle pointer"></div>
+    <div class="mainMenuBottom">
+      <menu class="mainMenuItems">
+        <li onclick="gotoBurden()">Burden</li>
+        <li onclick="gotoPatient()">Patient categories</li>
+        <li onclick="gotoPpIntro()">Patient selection</li>
+        <li onclick="gotoIntroInaqoui()">Introducing INAQOVI</li>
+        <li onclick="gotoAscertain()">ASCERTAIN study design</li>
+        <li onclick="gotoBio()">Bioequivalence</li>
+        <li onclick="gotoSafety()">Safety profile</li>
+        <li onclick="gotoPosology()">Posology</li>
+        <li onclick="gotoReasons()">Reasons to choose INAQOVI</li>
+      </menu>
+    </div>
+  </div>
+  <!-- End Main Menu -->
+  
+  <div class="mainWrapper">
+    
+    <header>
+      <h1>ASCERTAIN study design<sup>1,2</sup></h1>
+    </header>
+    
+    <main>
+      <img src="images/ascertain-main-en.svg" alt="">
+    </main>
+    
+    <footer>
+      <div class="buttons">
+        <button onclick="showPopUp02()">Eligibility</button><button onclick="showPopUp03()">Endpoints</button>
+      </div>
+      <p class="italic noBorder">Adapted from Garcia-Manero G et al. Lancet Haematol 2024; 11: e15–26.</p>
+      <p>AML = acute myeloid leukaemia, AUC = area under the curve, CI = confidence interval, CMML = chronic myelomonocytic leukaemia, IV = intravenous, MDS = myelodysplastic syndrome</p>
+      <div class="footerButtonsWrapper">
+        <div class="footerButtons">
+          <button class="footerHomeButton" onclick="gotoHome()"><img class="buttonIcon" src="images/home-button-icon.svg" alt=""></button>
+          <button onclick="location.href='assets/sm-pc-inaqovi-jun24.pdf'">PI</button>
+          <button onclick="showPopUp01()">References</button>
+        </div>
+        <div class="footerButtons">
+          <button class="footerHomeButton" onclick="JSprevSlide()"><img class="buttonIcon" src="images/footer-arrow-left.svg" alt=""></button>
+          <button class="footerHomeButton" onclick="JSnextSlide()"><img class="buttonIcon" src="images/footer-arrow-right.svg" alt=""></button>
+        </div>
+      </div>
+    </footer>
+        
+  </div>
+  
+</body>
+</html>

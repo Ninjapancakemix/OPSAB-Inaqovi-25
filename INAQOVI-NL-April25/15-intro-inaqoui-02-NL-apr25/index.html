@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>INAQOUI</title>
+  <link rel="stylesheet" href="css/styles.css" type="text/css">
+	<script src="js/inaqoui-en-functions.js"></script>
+  <script src="js/veeva-library.js"></script>
+</head>
+
+<body>
+  
+  <!-- Start PopUps -->
+  <div id="popUp01" class="popUpWrapper hidden">
+    <div class="popUpInner">
+      <a href="JavaScript:void(0)" onclick="closePopUp01()"><img class="poupUpClose" src="images/close-button.svg" alt=""></a>
+      <div class="popUpContent">
+        <h2 class="popUpHeading">References</h2>
+        <ol class="popUpText">
+          <li>INAQOVI. Summary of Product Characteristics.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+  <!-- End PopUps -->
+  
+  <!-- Start Main Menu -->
+  <div id="mainMenu" class="mainMenuWrapper">
+    <div class="mainMenuTop"></div>
+    <div onclick="menuSlide()" class="mainMenuMiddle pointer"></div>
+    <div class="mainMenuBottom">
+      <menu class="mainMenuItems">
+        <li onclick="gotoBurden()">Burden</li>
+        <li onclick="gotoPatient()">Patient categories</li>
+        <li onclick="gotoPpIntro()">Patient selection</li>
+        <li onclick="gotoIntroInaqoui()">Introducing INAQOVI</li>
+        <li onclick="gotoAscertain()">ASCERTAIN study design</li>
+        <li onclick="gotoBio()">Bioequivalence</li>
+        <li onclick="gotoSafety()">Safety profile</li>
+        <li onclick="gotoPosology()">Posology</li>
+        <li onclick="gotoReasons()">Reasons to choose INAQOVI</li>
+      </menu>
+    </div>
+  </div>
+  <!-- End Main Menu -->
+  
+  <div class="mainWrapper">
+    
+    <main>
+      <img src="images/inaqoui-intro-02-main.svg" alt="">
+    </main>
+    
+    <footer>
+      <h3>INAQOVI is an oral HMA that can be taken by patients in the comfort of their own home</h3>
+      <p>CDA = cytidine deaminase, HMA = hypomethylating agent</p>
+      <div class="footerButtonsWrapper">
+        <div class="footerButtons">
+          <button class="footerHomeButton" onclick="gotoHome()"><img class="buttonIcon" src="images/home-button-icon.svg" alt=""></button>
+          <button onclick="location.href='assets/sm-pc-inaqovi-jun24.pdf'">PI</button>
+          <button onclick="showPopUp01()">References</button>
+        </div>
+        <div class="footerButtons">
+          <button class="footerHomeButton" onclick="JSprevSlide()"><img class="buttonIcon" src="images/footer-arrow-left.svg" alt=""></button>
+          <button class="footerHomeButton" onclick="JSnextSlide()"><img class="buttonIcon" src="images/footer-arrow-right.svg" alt=""></button>
+        </div>
+      </div>
+    </footer>
+        
+  </div>
+	
+</body>
+</html>

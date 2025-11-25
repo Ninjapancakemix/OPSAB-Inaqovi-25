@@ -1,0 +1,324 @@
+# Query: nord-jan25
+
+279 results - 21 files
+
+02-burden-01-nord2-jan25\js\inaqoui-en-functions.js:
+  11: 	com.veeva.clm.gotoSlide("01-home-01-nord2-jan25.zip","");
+  16:   com.veeva.clm.gotoSlide("02-burden-01-nord2-jan25.zip","");
+  20:   com.veeva.clm.gotoSlide("04-patient-cat-nord2-jan25.zip","");
+  24:   com.veeva.clm.gotoSlide("05-pp-intro-nord2-jan25.zip","");
+  28:   com.veeva.clm.gotoSlide("14-intro-inaqoui-01-nord2-jan25.zip","");
+  32:   com.veeva.clm.gotoSlide("17-ascertain-nord2-jan25.zip","");
+  36:   com.veeva.clm.gotoSlide("18-bio-nord2-jan25.zip","");
+  40:   com.veeva.clm.gotoSlide("19-iv-nord2-jan25.zip","");
+  44:   com.veeva.clm.gotoSlide("19-comparison-nord2-jan25.zip","");
+  48:   com.veeva.clm.gotoSlide("19-safety-nord2-jan25.zip","");
+  52:   com.veeva.clm.gotoSlide("20-posology-01-nord2-jan25.zip","");
+  56:   com.veeva.clm.gotoSlide("22-reasons-01-nord2-jan25.zip","");
+
+03-burden-02-nord2-jan25\js\inaqoui-en-functions.js:
+  11: 	com.veeva.clm.gotoSlide("01-home-01-nord2-jan25.zip","");
+  16:   com.veeva.clm.gotoSlide("02-burden-01-nord2-jan25.zip","");
+  20:   com.veeva.clm.gotoSlide("04-patient-cat-nord2-jan25.zip","");
+  24:   com.veeva.clm.gotoSlide("05-pp-intro-nord2-jan25.zip","");
+  28:   com.veeva.clm.gotoSlide("14-intro-inaqoui-01-nord2-jan25.zip","");
+  32:   com.veeva.clm.gotoSlide("17-ascertain-nord2-jan25.zip","");
+  36:   com.veeva.clm.gotoSlide("18-bio-nord2-jan25.zip","");
+  40:   com.veeva.clm.gotoSlide("19-iv-nord2-jan25.zip","");
+  44:   com.veeva.clm.gotoSlide("19-comparison-nord2-jan25.zip","");
+  48:   com.veeva.clm.gotoSlide("19-safety-nord2-jan25.zip","");
+  52:   com.veeva.clm.gotoSlide("20-posology-01-nord2-jan25.zip","");
+  56:   com.veeva.clm.gotoSlide("22-reasons-01-nord2-jan25.zip","");
+
+04-patient-cat-nord2-jan25\js\inaqoui-en-functions.js:
+   11: 	com.veeva.clm.gotoSlide("01-home-01-nord2-jan25.zip","");
+   16:   com.veeva.clm.gotoSlide("02-burden-01-nord2-jan25.zip","");
+   20:   com.veeva.clm.gotoSlide("04-patient-cat-nord2-jan25.zip","");
+   24:   com.veeva.clm.gotoSlide("05-pp-intro-nord2-jan25.zip","");
+   28:   com.veeva.clm.gotoSlide("14-intro-inaqoui-01-nord2-jan25.zip","");
+   32:   com.veeva.clm.gotoSlide("17-ascertain-nord2-jan25.zip","");
+   36:   com.veeva.clm.gotoSlide("18-bio-nord2-jan25.zip","");
+   40:   com.veeva.clm.gotoSlide("19-iv-nord2-jan25.zip","");
+   44:   com.veeva.clm.gotoSlide("19-comparison-nord2-jan25.zip","");
+   48:   com.veeva.clm.gotoSlide("19-safety-nord2-jan25.zip","");
+   52:   com.veeva.clm.gotoSlide("20-posology-01-nord2-jan25.zip","");
+   56:   com.veeva.clm.gotoSlide("22-reasons-01-nord2-jan25.zip","");
+  231:   com.veeva.clm.gotoSlide("06-pp-david-01-nord2-jan25.zip","");
+  235:   com.veeva.clm.gotoSlide("07-pp-sonia-01-nord2-jan25.zip","");
+  239:   com.veeva.clm.gotoSlide("08-pp-hassan-01-nord2-jan25.zip","");
+  243:   com.veeva.clm.gotoSlide("09-pp-oleg-01-nord2-jan25.zip","");
+
+05-pp-intro-nord2-jan25\js\inaqoui-en-functions.js:
+   11: 	com.veeva.clm.gotoSlide("01-home-01-nord2-jan25.zip","");
+   16:   com.veeva.clm.gotoSlide("02-burden-01-nord2-jan25.zip","");
+   20:   com.veeva.clm.gotoSlide("04-patient-cat-nord2-jan25.zip","");
+   24:   com.veeva.clm.gotoSlide("05-pp-intro-nord2-jan25.zip","");
+   28:   com.veeva.clm.gotoSlide("14-intro-inaqoui-01-nord2-jan25.zip","");
+   32:   com.veeva.clm.gotoSlide("17-ascertain-nord2-jan25.zip","");
+   36:   com.veeva.clm.gotoSlide("18-bio-nord2-jan25.zip","");
+   40:   com.veeva.clm.gotoSlide("19-iv-nord2-jan25.zip","");
+   44:   com.veeva.clm.gotoSlide("19-comparison-nord2-jan25.zip","");
+   48:   com.veeva.clm.gotoSlide("19-safety-nord2-jan25.zip","");
+   52:   com.veeva.clm.gotoSlide("20-posology-01-nord2-jan25.zip","");
+   56:   com.veeva.clm.gotoSlide("22-reasons-01-nord2-jan25.zip","");
+   81:   com.veeva.clm.gotoSlide("06-pp-david-01-nord2-jan25.zip","");
+   89:   com.veeva.clm.gotoSlide("07-pp-sonia-01-nord2-jan25.zip","");
+   97:   com.veeva.clm.gotoSlide("08-pp-hassan-01-nord2-jan25.zip","");
+  105:   com.veeva.clm.gotoSlide("09-pp-oleg-01-nord2-jan25.zip","");
+
+06-pp-david-01-nord2-jan25\js\inaqoui-en-functions.js:
+  11: 	com.veeva.clm.gotoSlide("01-home-01-nord2-jan25.zip","");
+  16:   com.veeva.clm.gotoSlide("02-burden-01-nord2-jan25.zip","");
+  20:   com.veeva.clm.gotoSlide("04-patient-cat-nord2-jan25.zip","");
+  24:   com.veeva.clm.gotoSlide("05-pp-intro-nord2-jan25.zip","");
+  28:   com.veeva.clm.gotoSlide("14-intro-inaqoui-01-nord2-jan25.zip","");
+  32:   com.veeva.clm.gotoSlide("17-ascertain-nord2-jan25.zip","");
+  36:   com.veeva.clm.gotoSlide("18-bio-nord2-jan25.zip","");
+  40:   com.veeva.clm.gotoSlide("19-iv-nord2-jan25.zip","");
+  44:   com.veeva.clm.gotoSlide("19-comparison-nord2-jan25.zip","");
+  48:   com.veeva.clm.gotoSlide("19-safety-nord2-jan25.zip","");
+  52:   com.veeva.clm.gotoSlide("20-posology-01-nord2-jan25.zip","");
+  56:   com.veeva.clm.gotoSlide("22-reasons-01-nord2-jan25.zip","");
+  78:   com.veeva.clm.gotoSlide("10-pp-david-02-nord2-jan25.zip","");
+  82:   com.veeva.clm.gotoSlide("11-pp-sonia-02-nord2-jan25.zip","");
+  86:   com.veeva.clm.gotoSlide("12-pp-hassan-02-nord2-jan25.zip","");
+  90:   com.veeva.clm.gotoSlide("13-pp-oleg-02-nord2-jan25.zip","");
+
+07-pp-sonia-01-nord2-jan25\js\inaqoui-en-functions.js:
+  11: 	com.veeva.clm.gotoSlide("01-home-01-nord2-jan25.zip","");
+  16:   com.veeva.clm.gotoSlide("02-burden-01-nord2-jan25.zip","");
+  20:   com.veeva.clm.gotoSlide("04-patient-cat-nord2-jan25.zip","");
+  24:   com.veeva.clm.gotoSlide("05-pp-intro-nord2-jan25.zip","");
+  28:   com.veeva.clm.gotoSlide("14-intro-inaqoui-01-nord2-jan25.zip","");
+  32:   com.veeva.clm.gotoSlide("17-ascertain-nord2-jan25.zip","");
+  36:   com.veeva.clm.gotoSlide("18-bio-nord2-jan25.zip","");
+  40:   com.veeva.clm.gotoSlide("19-iv-nord2-jan25.zip","");
+  44:   com.veeva.clm.gotoSlide("19-comparison-nord2-jan25.zip","");
+  48:   com.veeva.clm.gotoSlide("19-safety-nord2-jan25.zip","");
+  52:   com.veeva.clm.gotoSlide("20-posology-01-nord2-jan25.zip","");
+  56:   com.veeva.clm.gotoSlide("22-reasons-01-nord2-jan25.zip","");
+  78:   com.veeva.clm.gotoSlide("10-pp-david-02-nord2-jan25.zip","");
+  82:   com.veeva.clm.gotoSlide("11-pp-sonia-02-nord2-jan25.zip","");
+  86:   com.veeva.clm.gotoSlide("12-pp-hassan-02-nord2-jan25.zip","");
+  90:   com.veeva.clm.gotoSlide("13-pp-oleg-02-nord2-jan25.zip","");
+
+08-pp-hassan-01-nord2-jan25\js\inaqoui-en-functions.js:
+  11: 	com.veeva.clm.gotoSlide("01-home-01-nord2-jan25.zip","");
+  16:   com.veeva.clm.gotoSlide("02-burden-01-nord2-jan25.zip","");
+  20:   com.veeva.clm.gotoSlide("04-patient-cat-nord2-jan25.zip","");
+  24:   com.veeva.clm.gotoSlide("05-pp-intro-nord2-jan25.zip","");
+  28:   com.veeva.clm.gotoSlide("14-intro-inaqoui-01-nord2-jan25.zip","");
+  32:   com.veeva.clm.gotoSlide("17-ascertain-nord2-jan25.zip","");
+  36:   com.veeva.clm.gotoSlide("18-bio-nord2-jan25.zip","");
+  40:   com.veeva.clm.gotoSlide("19-iv-nord2-jan25.zip","");
+  44:   com.veeva.clm.gotoSlide("19-comparison-nord2-jan25.zip","");
+  48:   com.veeva.clm.gotoSlide("19-safety-nord2-jan25.zip","");
+  52:   com.veeva.clm.gotoSlide("20-posology-01-nord2-jan25.zip","");
+  56:   com.veeva.clm.gotoSlide("22-reasons-01-nord2-jan25.zip","");
+  78:   com.veeva.clm.gotoSlide("10-pp-david-02-nord2-jan25.zip","");
+  82:   com.veeva.clm.gotoSlide("11-pp-sonia-02-nord2-jan25.zip","");
+  86:   com.veeva.clm.gotoSlide("12-pp-hassan-02-nord2-jan25.zip","");
+  90:   com.veeva.clm.gotoSlide("13-pp-oleg-02-nord2-jan25.zip","");
+
+09-pp-oleg-01-nord2-jan25\js\inaqoui-en-functions.js:
+  11: 	com.veeva.clm.gotoSlide("01-home-01-nord2-jan25.zip","");
+  16:   com.veeva.clm.gotoSlide("02-burden-01-nord2-jan25.zip","");
+  20:   com.veeva.clm.gotoSlide("04-patient-cat-nord2-jan25.zip","");
+  24:   com.veeva.clm.gotoSlide("05-pp-intro-nord2-jan25.zip","");
+  28:   com.veeva.clm.gotoSlide("14-intro-inaqoui-01-nord2-jan25.zip","");
+  32:   com.veeva.clm.gotoSlide("17-ascertain-nord2-jan25.zip","");
+  36:   com.veeva.clm.gotoSlide("18-bio-nord2-jan25.zip","");
+  40:   com.veeva.clm.gotoSlide("19-iv-nord2-jan25.zip","");
+  44:   com.veeva.clm.gotoSlide("19-comparison-nord2-jan25.zip","");
+  48:   com.veeva.clm.gotoSlide("19-safety-nord2-jan25.zip","");
+  52:   com.veeva.clm.gotoSlide("20-posology-01-nord2-jan25.zip","");
+  56:   com.veeva.clm.gotoSlide("22-reasons-01-nord2-jan25.zip","");
+  78:   com.veeva.clm.gotoSlide("10-pp-david-02-nord2-jan25.zip","");
+  82:   com.veeva.clm.gotoSlide("11-pp-sonia-02-nord2-jan25.zip","");
+  86:   com.veeva.clm.gotoSlide("12-pp-hassan-02-nord2-jan25.zip","");
+  90:   com.veeva.clm.gotoSlide("13-pp-oleg-02-nord2-jan25.zip","");
+
+10-pp-david-02-nord2-jan25\js\inaqoui-en-functions.js:
+  11: 	com.veeva.clm.gotoSlide("01-home-01-nord2-jan25.zip","");
+  16:   com.veeva.clm.gotoSlide("02-burden-01-nord2-jan25.zip","");
+  20:   com.veeva.clm.gotoSlide("04-patient-cat-nord2-jan25.zip","");
+  24:   com.veeva.clm.gotoSlide("05-pp-intro-nord2-jan25.zip","");
+  28:   com.veeva.clm.gotoSlide("14-intro-inaqoui-01-nord2-jan25.zip","");
+  32:   com.veeva.clm.gotoSlide("17-ascertain-nord2-jan25.zip","");
+  36:   com.veeva.clm.gotoSlide("18-bio-nord2-jan25.zip","");
+  40:   com.veeva.clm.gotoSlide("19-iv-nord2-jan25.zip","");
+  44:   com.veeva.clm.gotoSlide("19-comparison-nord2-jan25.zip","");
+  48:   com.veeva.clm.gotoSlide("19-safety-nord2-jan25.zip","");
+  52:   com.veeva.clm.gotoSlide("20-posology-01-nord2-jan25.zip","");
+  56:   com.veeva.clm.gotoSlide("22-reasons-01-nord2-jan25.zip","");
+
+11-pp-sonia-02-nord2-jan25\js\inaqoui-en-functions.js:
+  11: 	com.veeva.clm.gotoSlide("01-home-01-nord2-jan25.zip","");
+  16:   com.veeva.clm.gotoSlide("02-burden-01-nord2-jan25.zip","");
+  20:   com.veeva.clm.gotoSlide("04-patient-cat-nord2-jan25.zip","");
+  24:   com.veeva.clm.gotoSlide("05-pp-intro-nord2-jan25.zip","");
+  28:   com.veeva.clm.gotoSlide("14-intro-inaqoui-01-nord2-jan25.zip","");
+  32:   com.veeva.clm.gotoSlide("17-ascertain-nord2-jan25.zip","");
+  36:   com.veeva.clm.gotoSlide("18-bio-nord2-jan25.zip","");
+  40:   com.veeva.clm.gotoSlide("19-iv-nord2-jan25.zip","");
+  44:   com.veeva.clm.gotoSlide("19-comparison-nord2-jan25.zip","");
+  48:   com.veeva.clm.gotoSlide("19-safety-nord2-jan25.zip","");
+  52:   com.veeva.clm.gotoSlide("20-posology-01-nord2-jan25.zip","");
+  56:   com.veeva.clm.gotoSlide("22-reasons-01-nord2-jan25.zip","");
+
+12-pp-hassan-02-nord2-jan25\js\inaqoui-en-functions.js:
+  11:   com.veeva.clm.gotoSlide("01-home-01-nord2-jan25.zip","");
+  16:   com.veeva.clm.gotoSlide("02-burden-01-nord2-jan25.zip","");
+  20:   com.veeva.clm.gotoSlide("04-patient-cat-nord2-jan25.zip","");
+  24:   com.veeva.clm.gotoSlide("05-pp-intro-nord2-jan25.zip","");
+  28:   com.veeva.clm.gotoSlide("14-intro-inaqoui-01-nord2-jan25.zip","");
+  32:   com.veeva.clm.gotoSlide("17-ascertain-nord2-jan25.zip","");
+  36:   com.veeva.clm.gotoSlide("18-bio-nord2-jan25.zip","");
+  40:   com.veeva.clm.gotoSlide("19-iv-nord2-jan25.zip","");
+  44:   com.veeva.clm.gotoSlide("19-comparison-nord2-jan25.zip","");
+  48:   com.veeva.clm.gotoSlide("19-safety-nord2-jan25.zip","");
+  52:   com.veeva.clm.gotoSlide("20-posology-01-nord2-jan25.zip","");
+  56:   com.veeva.clm.gotoSlide("22-reasons-01-nord2-jan25.zip","");
+
+13-pp-oleg-02-nord2-jan25\js\inaqoui-en-functions.js:
+  11:   com.veeva.clm.gotoSlide("01-home-01-nord2-jan25.zip","");
+  16:   com.veeva.clm.gotoSlide("02-burden-01-nord2-jan25.zip","");
+  20:   com.veeva.clm.gotoSlide("04-patient-cat-nord2-jan25.zip","");
+  24:   com.veeva.clm.gotoSlide("05-pp-intro-nord2-jan25.zip","");
+  28:   com.veeva.clm.gotoSlide("14-intro-inaqoui-01-nord2-jan25.zip","");
+  32:   com.veeva.clm.gotoSlide("17-ascertain-nord2-jan25.zip","");
+  36:   com.veeva.clm.gotoSlide("18-bio-nord2-jan25.zip","");
+  40:   com.veeva.clm.gotoSlide("19-iv-nord2-jan25.zip","");
+  44:   com.veeva.clm.gotoSlide("19-comparison-nord2-jan25.zip","");
+  48:   com.veeva.clm.gotoSlide("19-safety-nord2-jan25.zip","");
+  52:   com.veeva.clm.gotoSlide("20-posology-01-nord2-jan25.zip","");
+  56:   com.veeva.clm.gotoSlide("22-reasons-01-nord2-jan25.zip","");
+
+14-intro-inaqoui-01-nord2-jan25\js\inaqoui-en-functions.js:
+  11: 	com.veeva.clm.gotoSlide("01-home-01-nord2-jan25.zip","");
+  16:   com.veeva.clm.gotoSlide("02-burden-01-nord2-jan25.zip","");
+  20:   com.veeva.clm.gotoSlide("04-patient-cat-nord2-jan25.zip","");
+  24:   com.veeva.clm.gotoSlide("05-pp-intro-nord2-jan25.zip","");
+  28:   com.veeva.clm.gotoSlide("14-intro-inaqoui-01-nord2-jan25.zip","");
+  32:   com.veeva.clm.gotoSlide("17-ascertain-nord2-jan25.zip","");
+  36:   com.veeva.clm.gotoSlide("18-bio-nord2-jan25.zip","");
+  40:   com.veeva.clm.gotoSlide("19-iv-nord2-jan25.zip","");
+  44:   com.veeva.clm.gotoSlide("19-comparison-nord2-jan25.zip","");
+  48:   com.veeva.clm.gotoSlide("19-safety-nord2-jan25.zip","");
+  52:   com.veeva.clm.gotoSlide("20-posology-01-nord2-jan25.zip","");
+  56:   com.veeva.clm.gotoSlide("22-reasons-01-nord2-jan25.zip","");
+
+15-intro-inaqoui-02-nord2-jan25\js\inaqoui-en-functions.js:
+  11: 	com.veeva.clm.gotoSlide("01-home-01-nord2-jan25.zip","");
+  16:   com.veeva.clm.gotoSlide("02-burden-01-nord2-jan25.zip","");
+  20:   com.veeva.clm.gotoSlide("04-patient-cat-nord2-jan25.zip","");
+  24:   com.veeva.clm.gotoSlide("05-pp-intro-nord2-jan25.zip","");
+  28:   com.veeva.clm.gotoSlide("14-intro-inaqoui-01-nord2-jan25.zip","");
+  32:   com.veeva.clm.gotoSlide("17-ascertain-nord2-jan25.zip","");
+  36:   com.veeva.clm.gotoSlide("18-bio-nord2-jan25.zip","");
+  40:   com.veeva.clm.gotoSlide("19-iv-nord2-jan25.zip","");
+  44:   com.veeva.clm.gotoSlide("19-comparison-nord2-jan25.zip","");
+  48:   com.veeva.clm.gotoSlide("19-safety-nord2-jan25.zip","");
+  52:   com.veeva.clm.gotoSlide("20-posology-01-nord2-jan25.zip","");
+  56:   com.veeva.clm.gotoSlide("22-reasons-01-nord2-jan25.zip","");
+
+16-intro-inaqoui-03-nord2-jan25\js\inaqoui-en-functions.js:
+  11: 	com.veeva.clm.gotoSlide("01-home-01-nord2-jan25.zip","");
+  16:   com.veeva.clm.gotoSlide("02-burden-01-nord2-jan25.zip","");
+  20:   com.veeva.clm.gotoSlide("04-patient-cat-nord2-jan25.zip","");
+  24:   com.veeva.clm.gotoSlide("05-pp-intro-nord2-jan25.zip","");
+  28:   com.veeva.clm.gotoSlide("14-intro-inaqoui-01-nord2-jan25.zip","");
+  32:   com.veeva.clm.gotoSlide("17-ascertain-nord2-jan25.zip","");
+  36:   com.veeva.clm.gotoSlide("18-bio-nord2-jan25.zip","");
+  40:   com.veeva.clm.gotoSlide("19-iv-nord2-jan25.zip","");
+  44:   com.veeva.clm.gotoSlide("19-comparison-nord2-jan25.zip","");
+  48:   com.veeva.clm.gotoSlide("19-safety-nord2-jan25.zip","");
+  52:   com.veeva.clm.gotoSlide("20-posology-01-nord2-jan25.zip","");
+  56:   com.veeva.clm.gotoSlide("22-reasons-01-nord2-jan25.zip","");
+
+17-ascertain-nord2-jan25\js\inaqoui-en-functions.js:
+  11: 	com.veeva.clm.gotoSlide("01-home-01-nord2-jan25.zip","");
+  16:   com.veeva.clm.gotoSlide("02-burden-01-nord2-jan25.zip","");
+  20:   com.veeva.clm.gotoSlide("04-patient-cat-nord2-jan25.zip","");
+  24:   com.veeva.clm.gotoSlide("05-pp-intro-nord2-jan25.zip","");
+  28:   com.veeva.clm.gotoSlide("14-intro-inaqoui-01-nord2-jan25.zip","");
+  32:   com.veeva.clm.gotoSlide("17-ascertain-nord2-jan25.zip","");
+  36:   com.veeva.clm.gotoSlide("18-bio-nord2-jan25.zip","");
+  40:   com.veeva.clm.gotoSlide("19-iv-nord2-jan25.zip","");
+  44:   com.veeva.clm.gotoSlide("19-comparison-nord2-jan25.zip","");
+  48:   com.veeva.clm.gotoSlide("19-safety-nord2-jan25.zip","");
+  52:   com.veeva.clm.gotoSlide("20-posology-01-nord2-jan25.zip","");
+  56:   com.veeva.clm.gotoSlide("22-reasons-01-nord2-jan25.zip","");
+
+18-bio-nord2-jan25\js\inaqoui-en-functions.js:
+   11: 	com.veeva.clm.gotoSlide("01-home-01-nord2-jan25.zip","");
+   16:   com.veeva.clm.gotoSlide("02-burden-01-nord2-jan25.zip","");
+   20:   com.veeva.clm.gotoSlide("04-patient-cat-nord2-jan25.zip","");
+   24:   com.veeva.clm.gotoSlide("05-pp-intro-nord2-jan25.zip","");
+   28:   com.veeva.clm.gotoSlide("14-intro-inaqoui-01-nord2-jan25.zip","");
+   32:   com.veeva.clm.gotoSlide("17-ascertain-nord2-jan25.zip","");
+   36:   com.veeva.clm.gotoSlide("18-bio-nord2-jan25.zip","");
+   40:   com.veeva.clm.gotoSlide("19-iv-nord2-jan25.zip","");
+   44:   com.veeva.clm.gotoSlide("19-comparison-nord2-jan25.zip","");
+   48:   com.veeva.clm.gotoSlide("19-safety-nord2-jan25.zip","");
+   52:   com.veeva.clm.gotoSlide("20-posology-01-nord2-jan25.zip","");
+   56:   com.veeva.clm.gotoSlide("22-reasons-01-nord2-jan25.zip","");
+   98:   com.veeva.clm.gotoSlide("06-pp-david-01-nord2-jan25.zip","");
+  102:   com.veeva.clm.gotoSlide("07-pp-sonia-01-nord2-jan25.zip","");
+  106:   com.veeva.clm.gotoSlide("08-pp-hassan-01-nord2-jan25.zip","");
+
+19-safety-nord2-jan25\js\inaqoui-en-functions.js:
+  11: 	com.veeva.clm.gotoSlide("01-home-01-nord2-jan25.zip","");
+  16:   com.veeva.clm.gotoSlide("02-burden-01-nord2-jan25.zip","");
+  20:   com.veeva.clm.gotoSlide("04-patient-cat-nord2-jan25.zip","");
+  24:   com.veeva.clm.gotoSlide("05-pp-intro-nord2-jan25.zip","");
+  28:   com.veeva.clm.gotoSlide("14-intro-inaqoui-01-nord2-jan25.zip","");
+  32:   com.veeva.clm.gotoSlide("17-ascertain-nord2-jan25.zip","");
+  36:   com.veeva.clm.gotoSlide("18-bio-nord2-jan25.zip","");
+  40:   com.veeva.clm.gotoSlide("19-iv-nord2-jan25.zip","");
+  44:   com.veeva.clm.gotoSlide("19-comparison-nord2-jan25.zip","");
+  48:   com.veeva.clm.gotoSlide("19-safety-nord2-jan25.zip","");
+  52:   com.veeva.clm.gotoSlide("20-posology-01-nord2-jan25.zip","");
+  56:   com.veeva.clm.gotoSlide("22-reasons-01-nord2-jan25.zip","");
+
+20-posology-01-nord2-jan25\js\inaqoui-en-functions.js:
+  11: 	com.veeva.clm.gotoSlide("01-home-01-nord2-jan25.zip","");
+  16:   com.veeva.clm.gotoSlide("02-burden-01-nord2-jan25.zip","");
+  20:   com.veeva.clm.gotoSlide("04-patient-cat-nord2-jan25.zip","");
+  24:   com.veeva.clm.gotoSlide("05-pp-intro-nord2-jan25.zip","");
+  28:   com.veeva.clm.gotoSlide("14-intro-inaqoui-01-nord2-jan25.zip","");
+  32:   com.veeva.clm.gotoSlide("17-ascertain-nord2-jan25.zip","");
+  36:   com.veeva.clm.gotoSlide("18-bio-nord2-jan25.zip","");
+  40:   com.veeva.clm.gotoSlide("19-iv-nord2-jan25.zip","");
+  44:   com.veeva.clm.gotoSlide("19-comparison-nord2-jan25.zip","");
+  48:   com.veeva.clm.gotoSlide("19-safety-nord2-jan25.zip","");
+  52:   com.veeva.clm.gotoSlide("20-posology-01-nord2-jan25.zip","");
+  56:   com.veeva.clm.gotoSlide("22-reasons-01-nord2-jan25.zip","");
+
+21-posology-02-nord2-jan25\js\inaqoui-en-functions.js:
+  11: 	com.veeva.clm.gotoSlide("01-home-01-nord2-jan25.zip","");
+  16:   com.veeva.clm.gotoSlide("02-burden-01-nord2-jan25.zip","");
+  20:   com.veeva.clm.gotoSlide("04-patient-cat-nord2-jan25.zip","");
+  24:   com.veeva.clm.gotoSlide("05-pp-intro-nord2-jan25.zip","");
+  28:   com.veeva.clm.gotoSlide("14-intro-inaqoui-01-nord2-jan25.zip","");
+  32:   com.veeva.clm.gotoSlide("17-ascertain-nord2-jan25.zip","");
+  36:   com.veeva.clm.gotoSlide("18-bio-nord2-jan25.zip","");
+  40:   com.veeva.clm.gotoSlide("19-iv-nord2-jan25.zip","");
+  44:   com.veeva.clm.gotoSlide("19-comparison-nord2-jan25.zip","");
+  48:   com.veeva.clm.gotoSlide("19-safety-nord2-jan25.zip","");
+  52:   com.veeva.clm.gotoSlide("20-posology-01-nord2-jan25.zip","");
+  56:   com.veeva.clm.gotoSlide("22-reasons-01-nord2-jan25.zip","");
+
+22-reasons-01-nord2-jan25\js\inaqoui-en-functions.js:
+  11: 	com.veeva.clm.gotoSlide("01-home-01-nord2-jan25.zip","");
+  16:   com.veeva.clm.gotoSlide("02-burden-01-nord2-jan25.zip","");
+  20:   com.veeva.clm.gotoSlide("04-patient-cat-nord2-jan25.zip","");
+  24:   com.veeva.clm.gotoSlide("05-pp-intro-nord2-jan25.zip","");
+  28:   com.veeva.clm.gotoSlide("14-intro-inaqoui-01-nord2-jan25.zip","");
+  32:   com.veeva.clm.gotoSlide("17-ascertain-nord2-jan25.zip","");
+  36:   com.veeva.clm.gotoSlide("18-bio-nord2-jan25.zip","");
+  40:   com.veeva.clm.gotoSlide("19-iv-nord2-jan25.zip","");
+  44:   com.veeva.clm.gotoSlide("19-comparison-nord2-jan25.zip","");
+  48:   com.veeva.clm.gotoSlide("19-safety-nord2-jan25.zip","");
+  52:   com.veeva.clm.gotoSlide("20-posology-01-nord2-jan25.zip","");
+  56:   com.veeva.clm.gotoSlide("22-reasons-01-nord2-jan25.zip","");

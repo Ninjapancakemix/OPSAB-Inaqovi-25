@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For de novo AML patients ineligible for SIC, which factors would play a role in your prescription choice of an oral treatment?</title>
+  <link rel="stylesheet" href="css/styles.css" type="text/css">
+	<script src="js/inaqoui-en-functions.js"></script>
+  <script src="js/veeva-library.js"></script>
+</head>
+
+<body>
+  
+  <!-- Start Main Menu -->
+  <div id="mainMenu" class="mainMenuWrapper">
+    <div class="mainMenuTop"></div>
+    <div onclick="menuSlide()" class="mainMenuMiddle pointer"></div>
+    <div class="mainMenuBottom">
+      <menu class="mainMenuItems">
+        <li onclick="gotoBurden()">Burden</li>
+        <li onclick="gotoPatient()">Patient categories</li>
+        <li onclick="gotoPpIntro()">Patient selection</li>
+        <li onclick="gotoIntroInaqoui()">Introducing INAQOVI</li>
+        <li onclick="gotoAscertain()">ASCERTAIN study design</li>
+        <li onclick="gotoBio()">Bioequivalence</li>
+        <li onclick="gotoSafety()">Safety profile</li>
+        <li onclick="gotoPosology()">Posology</li>
+        <li onclick="gotoReasons()">Reasons to choose INAQOVI</li>
+      </menu>
+    </div>
+  </div>
+  <!-- End Main Menu -->
+  
+  <div class="mainWrapper">
+    
+    <header>
+      <h1>For de novo AML patients ineligible for SIC, which factors would play a role in your prescription choice of an oral treatment?</h1>
+    </header>
+    
+    <main>
+      <div class="mainColumns">
+        <div>
+          <img src="images/travel-time-icon.svg" alt="">
+          <button id="option1" class="option-button">Travel time to receive treatment</button>
+        </div>
+        <div>
+          <img src="images/motivation-icon.svg" alt="">
+          <button id="option2" class="option-button">Treatment motivation</button>
+        </div>
+        <div>
+          <img src="images/carer-icon.svg" alt="">
+          <button id="option3" class="option-button">Carer support</button>
+        </div>
+      </div>
+      <div class="mainColumns">
+        <div>
+          <img src="images/toxicity-icon.svg" alt="">
+          <button id="option4" class="option-button">Treatment toxicity</button>
+        </div>
+        <div>
+          <img src="images/mutatioins-icon.svg" alt="">
+          <button id="option5" class="option-button">Identified mutations</button>
+        </div>
+        <div>
+          <img src="images/ecog-icon.svg" alt="">
+          <button id="option6" class="option-button">ECOG performance status</button>
+        </div>
+      </div>
+      <div class="submitButton">
+        <button id="submit">Submit</button>
+      </div>
+    </main>
+    
+    <footer>
+      <p>AML = acute myeloid leukaemia, ECOG = Eastern Cooperative Oncology Group, SIC = standard induction chemotherapy</p>
+      <div class="footerButtonsWrapper">
+        <div class="footerButtons">
+          <button class="footerHomeButton" onclick="gotoHome()"><img class="buttonIcon" src="images/home-button-icon.svg" alt=""></button>
+          <button onclick="location.href='assets/sm-pc-inaqovi-jun24.pdf'">PI</button>
+        </div>
+        <div class="footerButtons">
+          <button class="footerHomeButton" onclick="JSprevSlide()"><img class="buttonIcon" src="images/footer-arrow-left.svg" alt=""></button>
+          <button class="footerHomeButton" onclick="JSnextSlide()"><img class="buttonIcon" src="images/footer-arrow-right.svg" alt=""></button>
+        </div>
+      </div>
+    </footer>
+        
+  </div>
+
+</body>
+</html>

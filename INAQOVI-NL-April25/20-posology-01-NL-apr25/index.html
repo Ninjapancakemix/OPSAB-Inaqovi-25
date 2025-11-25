@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>INAQOVI is dosed in a single tablet containing decitabine 35 mg/cedazuridine 100 mg, taken once daily on Days 1 through 5 of each 28-day cycle</title>
+  <link rel="stylesheet" href="css/styles.css" type="text/css">
+	<script src="js/inaqoui-en-functions.js"></script>
+  <script src="js/veeva-library.js"></script>
+</head>
+
+<body>
+  
+  <!-- Start PopUp 01 -->
+  <div id="popUp01" class="popUpWrapper hidden">
+    <div class="popUpInner01">
+      <a href="JavaScript:void(0)" onclick="closePopUp01()"><img class="poupUpClose" src="images/close-button.svg" alt=""></a>
+      <div class="popUpContent">
+        <h2 class="popUpHeading">References</h2>
+        <ol class="popUpText">
+          <li>INAQOVI. Summary of Product Characteristics.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+  <!-- End PopUp 01 -->
+
+  <!-- Start PopUp 02 -->
+  <div id="popUp02" class="popUpWrapper hidden">
+    <div class="popUpInner01">
+      <a href="JavaScript:void(0)" onclick="closePopUp02()"><img class="poupUpClose" src="images/close-button.svg" alt=""></a>
+      <div class="popUpContent">
+        <h4><span class="bold">CONSIDER</span> premedication with standard antiemetic therapy prior to each dose to minimise nausea and vomiting<sup>1</sup></h4>
+        <h4><span class="bold">MANAGE</span> toxicity using dose delay, dose modification and growth factors where appropriate<sup>1</sup></h4>
+        <h4><span class="bold">DELAY</span> or reduce the dose per cycle for haematologic and non-haematologic toxicities<sup>1</sup></h4>
+        <h4><span class="bold">ADMINISTER</span> growth factors and anti-infective therapies for treatment or prophylaxis as appropriate<sup>1</sup></h4>
+        <ol class="popUpText">
+          <li>INAQOVI. Summary of Product Characteristics.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+  <!-- End PopUp 02 -->
+  
+  <!-- Start Main Menu -->
+  <div id="mainMenu" class="mainMenuWrapper">
+    <div class="mainMenuTop"></div>
+    <div onclick="menuSlide()" class="mainMenuMiddle pointer"></div>
+    <div class="mainMenuBottom">
+      <menu class="mainMenuItems">
+        <li onclick="gotoBurden()">Burden</li>
+        <li onclick="gotoPatient()">Patient categories</li>
+        <li onclick="gotoPpIntro()">Patient selection</li>
+        <li onclick="gotoIntroInaqoui()">Introducing INAQOVI</li>
+        <li onclick="gotoAscertain()">ASCERTAIN study design</li>
+        <li onclick="gotoBio()">Bioequivalence</li>
+        <li onclick="gotoSafety()">Safety profile</li>
+        <li onclick="gotoPosology()">Posology</li>
+        <li onclick="gotoReasons()">Reasons to choose INAQOVI</li>
+      </menu>
+    </div>
+  </div>
+  <!-- End Main Menu -->
+  
+  <div class="mainWrapper">
+    
+    <header>
+      <h1>INAQOVI is dosed in a single tablet containing<br>decitabine 35 mg/cedazuridine 100 mg, taken once daily<br>on Days 1 through 5 of each 28-day cycle<sup>1</sup></h1>
+    </header>
+    
+    <main>
+      <img src="images/posology-01-main-en.svg" alt="">
+    </main>
+    
+    <footer>
+      <div class="footerColumns">
+        <h3>Do NOT substitute INAQOVI for an<br>IV decitabine product within a cycle<sup>1</sup></h3>
+        <button onclick="showPopUp02()">Key considerations</button>
+      </div>
+      <p>IV = intravenous</p>
+      <div class="footerButtonsWrapper">
+        <div class="footerButtons">
+          <button class="footerHomeButton" onclick="gotoHome()"><img class="buttonIcon" src="images/home-button-icon.svg" alt=""></button>
+          <button onclick="location.href='assets/sm-pc-inaqovi-jun24.pdf'">PI</button>
+          <button onclick="showPopUp01()">References</button>
+        </div>
+        <div class="footerButtons">
+          <button class="footerHomeButton" onclick="JSprevSlide()"><img class="buttonIcon" src="images/footer-arrow-left.svg" alt=""></button>
+          <button class="footerHomeButton" onclick="JSnextSlide()"><img class="buttonIcon" src="images/footer-arrow-right.svg" alt=""></button>
+        </div>
+      </div>
+    </footer>
+        
+  </div>
+  
+</body>
+</html>
